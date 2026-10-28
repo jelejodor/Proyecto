@@ -1,0 +1,86 @@
+#include <Arduino.h>
+#include "HX711.h"
+#include <WiFi.h>
+#include <HTTPClient.h>
+
+const char* ssid = "Nombre del Internet";
+const char* password = "Contrasena del Internet";
+const char* servidor = "http://IP del dispositivo/Nombre de la carpeta/api/recibir_peso.php";
+const char* identificador = "SHELV_SENSOR_01";
+
+const int LOADCELL_DOUT_PIN = 26;
+const int LOADCELL_SCK_PIN = 27;
+
+HX711 scale;
+
+void setup() {
+  Serial.begin(115200);
+
+  WiFi.begin(ssid, password);
+
+  Serial.print("Conectando a Wi-Fi");
+
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+
+  Serial.println();
+  Serial.println("Wi-Fi conectado");
+  Serial.print("IP de ESP32: ");
+  Serial.println(WiFi.localIP());
+
+  scale.begin(LOADCELL_DOUT_PIN, LOADCELL_SCK_PIN);
+
+  // Factor de calibración
+  scale.set_scale(379.6);
+
+  Serial.println("Tara...");
+  delay(2000);
+
+  scale.tare();
+
+  Serial.println("Balanza lista.");
+}
+
+void loop() {
+
+  // Obtener peso en gramos
+  float lectura = scale.get_units(10);
+
+  // Mostrar peso sin decimales
+  Serial.print("Peso: ");
+  Serial.print(lectura, 0);
+  Serial.println(" g");
+
+  if (WiFi.status() == WL_CONNECTED) {
+
+    HTTPClient http;
+
+    http.begin(servidor);
+    http.addHeader("Content-Type", "application/x-www-form-urlencoded");
+
+    // Enviar el peso en gramos, sin decimales
+    String datos = "identificador=" + String(identificador)
+                 + "&peso=" + String(lectura, 0);
+
+    int codigo = http.POST(datos);
+
+    Serial.print("Respuesta PHP: ");
+    Serial.println(codigo);
+
+    String respuesta = http.getString();
+
+    Serial.println("PHP dice:");
+    Serial.println(respuesta);
+
+    http.end();
+
+  } else {
+
+    Serial.println("Wi-Fi desconectado");
+
+  }
+
+  delay(2000);
+}
