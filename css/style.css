@@ -1,0 +1,3824 @@
+/* =========================================================
+   SHELV — ESTILOS BASE
+   ========================================================= */
+
+:root {
+
+    /* =====================================================
+       IDENTIDAD PRINCIPAL — SHELV
+    ===================================================== */
+
+    --shelv-green-dark: #3f6f5c;
+    --shelv-green: #4f806b;
+    --shelv-green-light: #dcebe3;
+    --shelv-green-pale: #eef6f1;
+
+
+    /* =====================================================
+       COLORES COMPLEMENTARIOS
+    ===================================================== */
+
+    --shelv-blue: #5b82a8;
+    --shelv-blue-pale: #edf3f8;
+
+    --shelv-yellow: #d6a63a;
+    --shelv-yellow-pale: #fff7df;
+
+    --shelv-orange: #d9823b;
+    --shelv-orange-pale: #fff0e5;
+
+    --shelv-red: #c95c5c;
+    --shelv-red-pale: #fbecec;
+
+    --shelv-purple: #8068a6;
+    --shelv-purple-pale: #f2eef8;
+
+
+    /* =====================================================
+       FONDOS Y SUPERFICIES
+    ===================================================== */
+
+    --shelv-background: #f6f8f7;
+    --shelv-white: #ffffff;
+
+    --shelv-surface-soft: #f9fbfa;
+
+
+    /* =====================================================
+       TEXTOS
+    ===================================================== */
+
+    --shelv-text: #26352f;
+    --shelv-text-light: #6c7b74;
+    --shelv-text-muted: #89958f;
+
+
+    /* =====================================================
+       BORDES
+    ===================================================== */
+
+    --shelv-border: #e1e8e4;
+    --shelv-border-strong: #d2ddd7;
+
+
+    /* =====================================================
+       FORMAS Y SOMBRAS
+    ===================================================== */
+
+    --shelv-radius: 16px;
+    --shelv-radius-small: 10px;
+
+    --shelv-shadow:
+        0 4px 18px rgba(49, 92, 76, 0.07);
+
+    --shelv-shadow-hover:
+        0 10px 28px rgba(49, 92, 76, 0.11);
+
+
+    /* =====================================================
+       TRANSICIONES
+    ===================================================== */
+
+    --shelv-transition:
+        0.2s ease;
+
+}
+
+/* =========================================================
+   PALETAS DE SHELV
+========================================================= */
+
+
+/* VERDE SHELV */
+
+body.paleta-verde {
+
+    --shelv-green-dark: #3f6f5c;
+    --shelv-green: #4f806b;
+    --shelv-green-light: #dcebe3;
+    --shelv-green-pale: #eef6f1;
+
+}
+
+
+/* LAVANDA */
+
+body.paleta-lavanda {
+
+    --shelv-green-dark: #685b82;
+    --shelv-green: #8068a6;
+    --shelv-green-light: #e3ddef;
+    --shelv-green-pale: #f2eef8;
+
+}
+
+
+/* CELESTE */
+
+body.paleta-celeste {
+
+    --shelv-green-dark: #4d718f;
+    --shelv-green: #5b82a8;
+    --shelv-green-light: #dbe8f2;
+    --shelv-green-pale: #edf3f8;
+
+}
+
+
+/* DURAZNO */
+
+body.paleta-durazno {
+
+    --shelv-green-dark: #9a6748;
+    --shelv-green: #c27d58;
+    --shelv-green-light: #f0ddd1;
+    --shelv-green-pale: #fbf0e9;
+
+}
+
+
+/* AMARILLO PASTEL */
+
+body.paleta-amarillo {
+
+    --shelv-green-dark: #92732d;
+    --shelv-green: #b9953f;
+    --shelv-green-light: #eee2bb;
+    --shelv-green-pale: #faf5e5;
+
+}
+
+
+/* ROSA PASTEL */
+
+body.paleta-rosa {
+
+    --shelv-green-dark: #925f6d;
+    --shelv-green: #b87889;
+    --shelv-green-light: #efdce2;
+    --shelv-green-pale: #faf0f3;
+
+}
+
+/* =========================================================
+   FONDOS SEGÚN PALETA
+========================================================= */
+
+body.paleta-verde {
+    --shelv-background: #f1f6f3;
+}
+
+body.paleta-lavanda {
+    --shelv-background: #f5f1f8;
+}
+
+body.paleta-celeste {
+    --shelv-background: #f1f6fa;
+}
+
+body.paleta-durazno {
+    --shelv-background: #faf3ee;
+}
+
+body.paleta-amarillo {
+    --shelv-background: #faf7e9;
+}
+
+body.paleta-rosa {
+    --shelv-background: #faf2f5;
+}
+
+/* =========================================================
+   TEMA OSCURO — BASE
+========================================================= */
+
+body.tema-oscuro {
+
+    /* Fondos */
+
+    --shelv-background: #171a19;
+    --shelv-white: #242826;
+    --shelv-surface-soft: #202421;
+
+
+    /* Textos */
+
+    --shelv-text: #ffffff;
+    --shelv-text-light: #e4e8e6;
+    --shelv-text-muted: #c1c8c4;
+
+
+    /* Bordes */
+
+    --shelv-border: #3b423f;
+    --shelv-border-strong: #505854;
+
+
+    /* Sombras */
+
+    --shelv-shadow:
+        0 4px 18px rgba(0, 0, 0, 0.20);
+
+    --shelv-shadow-hover:
+        0 10px 28px rgba(0, 0, 0, 0.30);
+}
+/* =========================================================
+   TEMA OSCURO — SIDEBAR
+========================================================= */
+
+body.tema-oscuro .sidebar {
+
+    background-color: #2a2e2c;
+
+    border-right-color: #3a403d;
+}
+
+body.tema-oscuro .sidebar-nav a,
+body.tema-oscuro .sidebar-footer a {
+    color: #e1e5e3;
+}
+
+body.tema-oscuro .sidebar-nav a:hover,
+body.tema-oscuro .sidebar-footer a:hover {
+    background-color: var(--shelv-green-light);
+    color: var(--shelv-green-dark);
+}
+
+/* =========================================================
+   GENERAL
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-color: var(--shelv-background);
+    color: var(--shelv-text);
+
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+
+
+
+/* =========================================================
+   SIDEBAR
+   ========================================================= */
+
+.sidebar {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 250px;
+    height: 100vh;
+
+    padding: 28px 18px;
+
+    background-color: var(--shelv-white);
+
+    border-right: 1px solid var(--shelv-border);
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 1000;
+}
+
+
+/* Logo / nombre */
+
+.sidebar-brand {
+    padding: 0 12px 30px;
+}
+
+.sidebar-brand h1 {
+    margin: 0;
+
+    color: var(--shelv-green-dark);
+
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.sidebar-brand p {
+    margin: 5px 0 0;
+
+    color: var(--shelv-text-light);
+
+    font-size: 13px;
+}
+
+
+/* Navegación */
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+
+    gap: 6px;
+}
+
+.sidebar-nav a,
+.sidebar-footer a {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 11px 13px;
+
+    border-radius: 12px;
+
+    color: var(--shelv-text-light);
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition:
+    background-color var(--shelv-transition),
+    color var(--shelv-transition),
+    transform var(--shelv-transition);
+}
+
+.sidebar-nav a:hover,
+.sidebar-footer a:hover {
+    background-color: var(--shelv-green-pale);
+
+    color: var(--shelv-green-dark);
+
+    transform: translateX(2px);
+}
+
+
+/* Pie del sidebar */
+
+.sidebar-footer {
+    margin-top: auto;
+}
+
+
+/* =========================================================
+   CONTENIDO PRINCIPAL
+   ========================================================= */
+
+.main-content {
+    margin-left: 250px;
+
+    min-height: 100vh;
+
+    padding: 35px;
+}
+
+
+/* =========================================================
+   BIENVENIDA
+   ========================================================= */
+
+.welcome-section {
+    margin-bottom: 25px;
+}
+
+.welcome-section h2 {
+    margin-bottom: 8px;
+
+    color: var(--shelv-green-dark);
+
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.welcome-section p {
+    margin: 0;
+
+    max-width: 650px;
+
+    color: var(--shelv-text-light);
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   TARJETAS
+   ========================================================= */
+
+.dashboard-card {
+    height: 100%;
+
+    padding: 24px;
+
+    background-color: var(--shelv-white);
+
+    border: 1px solid var(--shelv-border);
+
+    border-radius: var(--shelv-radius);
+
+    box-shadow: var(--shelv-shadow);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+
+    box-shadow: var(--shelv-shadow-hover);
+}
+
+.dashboard-card h3 {
+    margin-bottom: 12px;
+
+    color: var(--shelv-green-dark);
+
+    font-size: 19px;
+    font-weight: 650;
+}
+
+.dashboard-card p {
+    min-height: 65px;
+
+    color: var(--shelv-text-light);
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   BOTONES
+   ========================================================= */
+
+.btn-success {
+    background-color: var(--shelv-green);
+
+    border-color: var(--shelv-green);
+
+    border-radius: 10px;
+
+    padding: 9px 16px;
+
+    font-size: 14px;
+}
+
+.btn-success:hover {
+    background-color: var(--shelv-green-dark);
+
+    border-color: var(--shelv-green-dark);
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.footer {
+    margin-left: 0;
+    width: 100%;
+    padding: 20px 35px;
+    border-top: 1px solid var(--shelv-border);
+    background-color: var(--shelv-white);
+    color: var(--shelv-text-light);
+    text-align: center;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        position: relative;
+
+        width: 100%;
+        height: auto;
+
+        border-right: none;
+        border-bottom: 1px solid var(--shelv-border);
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+
+        flex-wrap: wrap;
+    }
+
+    .sidebar-footer {
+        margin-top: 15px;
+    }
+
+    .main-content {
+        margin-left: 0;
+
+        padding: 25px 18px;
+    }
+
+    .footer {
+        margin-left: 0;
+
+        padding: 18px;
+    }
+}
+
+/* =========================================================
+   LAYOUT PRINCIPAL DE SHELV
+   ========================================================= */
+
+.pantry-main {
+    margin-left: 250px;
+    padding: 35px;
+    min-height: 100vh;
+}
+
+.pantry-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.pantry-eyebrow {
+    display: block;
+    margin-bottom: 6px;
+
+    color: var(--shelv-green);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.pantry-topbar h1 {
+    margin: 0 0 8px;
+
+    color: var(--shelv-green-dark);
+
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.pantry-card {
+    background-color: var(--shelv-white);
+
+    border: 1px solid var(--shelv-border);
+
+    border-radius: var(--shelv-radius);
+
+    box-shadow: var(--shelv-shadow);
+
+        transition:
+        transform var(--shelv-transition),
+        box-shadow var(--shelv-transition);
+}
+
+.pantry-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shelv-shadow-hover);
+}
+
+.pantry-topbar-mobile {
+    display: none;
+}
+
+/* =========================================================
+   TARJETAS DE CATEGORÍAS — INICIO
+   ========================================================= */
+
+.dashboard-category-card {
+    transition:
+        transform var(--shelv-transition),
+        box-shadow var(--shelv-transition);
+}
+
+.dashboard-category-icon {
+    width: 46px;
+    height: 46px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 13px;
+
+    font-size: 1.25rem;
+
+}
+
+.dashboard-category-green {
+    background-color: #d3eadc;
+    color: #3f6f5c;
+}
+
+.dashboard-category-blue {
+    background-color: #d6e6f5;
+    color: #4f78a1;
+}
+
+.dashboard-category-purple {
+    background-color: #e4d9f2;
+    color: #765b9b;
+}
+
+.dashboard-category-label {
+    display: block;
+
+    color: var(--shelv-text-light);
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.dashboard-category-number {
+    margin-top: 3px;
+
+    color: var(--shelv-text);
+
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+/* =========================================================
+   RESUMEN DE ALERTAS — INICIO
+   ========================================================= */
+
+.dashboard-alert-summary {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 18px;
+
+    border-radius: 14px;
+}
+
+.dashboard-alert-red {
+    background-color: #f6d9d9;
+    color: #b94b4b;
+}
+
+.dashboard-alert-yellow {
+    background-color: #f8e9bd;
+    color: #a77a18;
+}
+
+.dashboard-alert-orange {
+    background-color: #f6ddc8;
+    color: #c46d2e;
+}
+
+.dashboard-alert-icon {
+    width: 44px;
+    height: 44px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background-color: rgba(255, 255, 255, 0.55);
+
+    font-size: 1.2rem;
+}
+
+.dashboard-alert-number {
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.dashboard-alert-label {
+    margin-top: 3px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* =====================================================
+   ALERTAS — TARJETAS
+===================================================== */
+
+.alert-card {
+    transition:
+        transform var(--shelv-transition),
+        box-shadow var(--shelv-transition);
+}
+
+.alert-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shelv-shadow-hover);
+}
+
+.alert-card-icon {
+    width: 46px;
+    height: 46px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-right: 14px;
+
+    border-radius: 13px;
+
+    font-size: 1.2rem;
+}
+
+.alert-card-red {
+    background-color: #f3d2d2;
+    color: #b94b4b;
+}
+
+.alert-card-yellow {
+    background-color: #f5e4b5;
+    color: #a77a18;
+}
+
+.alert-card-orange {
+    background-color: #f3d7bd;
+    color: #c46d2e;
+}
+
+.alert-card-message {
+    color: var(--shelv-text-light);
+    font-size: 14px;
+}
+
+.alert-card-date {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 7px 11px;
+
+    border-radius: 9px;
+
+    background-color: var(--shelv-surface-soft);
+
+    color: var(--shelv-text-light);
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* =========================================================
+   NOTAS Y SENSOR — INICIO
+   ========================================================= */
+
+.dashboard-bottom-card {
+    display: flex;
+    flex-direction: column;
+
+    transition:
+        transform var(--shelv-transition),
+        box-shadow var(--shelv-transition);
+}
+
+.dashboard-bottom-icon {
+    width: 46px;
+    height: 46px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 13px;
+
+    font-size: 1.25rem;
+}
+
+.dashboard-notes-icon {
+    background-color: #e4d9f2;
+    color: #765b9b;
+}
+
+.dashboard-sensor-icon {
+    background-color: #d6e6f5;
+    color: #4f78a1;
+}
+
+.dashboard-sensor-status {
+    display: inline-block;
+
+    width: 8px;
+    height: 8px;
+
+    margin-right: 6px;
+
+    border-radius: 50%;
+
+    background-color: #5c9b72;
+
+    vertical-align: middle;
+}
+
+/* =========================================================
+   BOTONES PANTRY / SHELV
+   ========================================================= */
+
+.btn-pantry {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 17px;
+
+    background-color: var(--shelv-green);
+    border: 1px solid var(--shelv-green);
+    border-radius: 10px;
+
+    color: white;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.2s ease;
+}
+
+.btn-pantry:hover {
+    background-color: var(--shelv-green-dark);
+    border-color: var(--shelv-green-dark);
+    color: white;
+
+    transform: translateY(-1px);
+    box-shadow: 0 5px 14px rgba(49, 92, 76, 0.16);
+}
+
+.btn-pantry-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 9px 15px;
+
+    background-color: transparent;
+
+    border: 1px solid var(--shelv-border);
+    border-radius: 10px;
+
+    color: var(--shelv-green-dark);
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: 0.2s ease;
+}
+
+.btn-pantry-outline:hover {
+    background-color: var(--shelv-green-pale);
+    border-color: var(--shelv-green-light);
+
+    color: var(--shelv-green-dark);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   FORMULARIOS
+   ========================================================= */
+
+.form-control,
+.form-select {
+    border-color: var(--shelv-border);
+    border-radius: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--shelv-green);
+    box-shadow: 0 0 0 0.2rem rgba(79, 128, 107, 0.12);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .pantry-main {
+        margin-left: 0;
+        padding: 25px 18px;
+    }
+
+    .pantry-topbar {
+        flex-direction: column;
+    }
+
+    .pantry-topbar-mobile {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        padding: 15px 18px;
+
+        background-color: var(--shelv-white);
+        border-bottom: 1px solid var(--shelv-border);
+    }
+
+}
+
+
+/* =====================================================
+   NOTAS — LISTA ESTILO CUADERNO
+===================================================== */
+
+.note-list-item {
+    position: relative;
+    overflow: hidden;
+
+    background-color: #fffdf8;
+
+    border: 1px solid #eee8dc;
+
+    transition:
+        transform var(--shelv-transition),
+        box-shadow var(--shelv-transition);
+}
+
+.note-list-item:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shelv-shadow-hover);
+}
+
+.note-paper-line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+
+    width: 5px;
+
+    background-color: #8068a6;
+}
+
+.note-list-content {
+    display: flex;
+    align-items: flex-start;
+
+    padding: 22px 24px 22px 28px;
+
+    gap: 18px;
+}
+
+.note-list-icon {
+    width: 44px;
+    height: 44px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 11px;
+
+    background-color: #e4d9f2;
+
+    font-size: 1.15rem;
+}
+
+.note-list-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.note-list-title {
+    margin: 0 0 7px;
+
+    color: var(--shelv-text);
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.note-list-text {
+    color: var(--shelv-text-light);
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.note-list-date {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    margin-top: 13px;
+
+    color: var(--shelv-text-muted);
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.note-list-delete {
+    margin: 0;
+}
+
+.note-delete-button {
+    width: 32px;
+    height: 32px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 0;
+    border-radius: 50%;
+
+    background-color: #fdeaea;
+
+    color: #c95c5c;
+
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1;
+
+    transition:
+        background-color var(--shelv-transition),
+        transform var(--shelv-transition);
+}
+
+.note-delete-button:hover {
+    background-color: #f6d7d7;
+    transform: scale(1.05);
+}
+/* =====================================================
+   PRODUCTOS — AJUSTE VISUAL
+===================================================== */
+
+.producto-card {
+    transition:
+        transform var(--shelv-transition),
+        box-shadow var(--shelv-transition);
+}
+
+.producto-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shelv-shadow-hover);
+}
+
+.producto-category {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: var(--shelv-green);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.producto-name {
+    margin: 0;
+
+    color: var(--shelv-text);
+
+    font-size: 21px;
+    font-weight: 750;
+
+    line-height: 1.3;
+}
+
+.producto-card .badge {
+    padding: 6px 9px;
+
+    border-radius: 8px;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    border: 1px solid transparent;
+}
+
+.producto-card .badge.bg-success {
+    background-color: var(--shelv-green-pale) !important;
+    color: var(--shelv-green-dark) !important;
+
+    border-color: var(--shelv-green-light);
+}
+
+.producto-card .badge.bg-warning {
+    background-color: var(--shelv-yellow-pale) !important;
+    color: #9a7319 !important;
+
+    border-color: #f0dfad;
+}
+
+.producto-card .badge.bg-danger {
+    background-color: var(--shelv-red-pale) !important;
+    color: var(--shelv-red) !important;
+
+    border-color: #f2d4d4;
+}
+
+
+
+/* =====================================================
+   HISTORIAL
+===================================================== */
+
+.history-status {
+    flex-shrink: 0;
+
+    padding: 6px 9px;
+
+    background-color: var(--shelv-red-pale);
+
+    border: 1px solid #f2d4d4;
+    border-radius: 8px;
+
+    color: var(--shelv-red);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    line-height: 1;
+}
+
+.history-card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-top: 28px;
+}
+
+.history-date {
+    color: var(--shelv-text-light);
+
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.history-date strong {
+    color: var(--shelv-text);
+
+    font-weight: 600;
+}
+
+.history-restore-form {
+    margin: 0;
+}
+
+.history-restore-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 8px 14px;
+
+    background-color: var(--shelv-green);
+
+    border: 1px solid var(--shelv-green);
+    border-radius: 10px;
+
+    color: white;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    line-height: 1;
+
+    transition:
+        background-color var(--shelv-transition),
+        border-color var(--shelv-transition),
+        transform var(--shelv-transition),
+        box-shadow var(--shelv-transition);
+}
+
+.history-restore-button:hover {
+    background-color: var(--shelv-green-dark);
+    border-color: var(--shelv-green-dark);
+
+    color: white;
+
+    transform: translateY(-1px);
+
+    box-shadow: 0 5px 14px rgba(49, 92, 76, 0.16);
+}
+
+@media (max-width: 480px) {
+
+    .history-card-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .history-restore-button {
+        width: 100%;
+    }
+
+}
+/* =====================================================
+   SHELV — PÁGINA PÚBLICA
+===================================================== */
+
+.shelv-public {
+    min-height: 100vh;
+    background: var(--shelv-background);
+    color: var(--shelv-text);
+}
+
+
+/* -----------------------------------------------------
+   NAVBAR
+----------------------------------------------------- */
+
+.shelv-navbar {
+    width: 100%;
+    background: var(--shelv-white);
+    border-bottom: 1px solid var(--shelv-border);
+}
+
+.shelv-navbar-inner {
+    width: 100%;
+    min-height: 72px;
+
+    padding: 0 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.shelv-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--shelv-text);
+    text-decoration: none;
+
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.shelv-brand:hover {
+    color: var(--shelv-text);
+}
+
+.shelv-brand-mark {
+    width: 34px;
+    height: 34px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: var(--shelv-green);
+    color: white;
+
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.shelv-navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.shelv-login-link {
+    padding: 9px 14px;
+
+    color: var(--shelv-text-light);
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: color var(--shelv-transition);
+}
+
+.shelv-login-link:hover {
+    color: var(--shelv-green-dark);
+}
+
+.shelv-register-button {
+    padding: 9px 17px;
+
+    border: 1px solid var(--shelv-green);
+    border-radius: 10px;
+
+    background: var(--shelv-green);
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition:
+        background-color var(--shelv-transition),
+        border-color var(--shelv-transition),
+        transform var(--shelv-transition);
+}
+
+.shelv-register-button:hover {
+    background: var(--shelv-green-dark);
+    border-color: var(--shelv-green-dark);
+    color: white;
+
+    transform: translateY(-1px);
+}
+
+
+/* -----------------------------------------------------
+   HERO
+----------------------------------------------------- */
+
+.shelv-hero {
+    width: min(1120px, calc(100% - 56px));
+    margin: 0 auto;
+
+    min-height: 600px;
+    padding: 82px 0;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.shelv-hero-content {
+    max-width: 530px;
+    margin: 0 auto;
+}
+
+.shelv-hero-label {
+    display: block;
+
+    margin-bottom: 15px;
+
+    color: var(--shelv-green);
+
+    font-size: 11px;
+    font-weight: 750;
+
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.shelv-hero h1 {
+    margin: 0 0 20px;
+
+    color: var(--shelv-text);
+
+    font-size: clamp(52px, 6vw, 72px);
+    font-weight: 750;
+
+    line-height: 1;
+    letter-spacing: -0.04em;
+}
+
+.shelv-hero-description {
+    max-width: 500px;
+
+    margin: 0 auto 16px;
+
+    color: var(--shelv-text);
+
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.55;
+
+    text-align: center;
+}
+
+.shelv-hero-detail {
+    max-width: 500px;
+
+    margin: 0 auto;
+
+    color: var(--shelv-text-light);
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+
+    text-align: center;
+}
+
+
+/* -----------------------------------------------------
+   PANEL DEL HERO
+----------------------------------------------------- */
+
+.shelv-hero-panel {
+    width: 100%;
+    max-width: 420px;
+
+    margin: 0 auto;
+    padding: 27px;
+
+    background: var(--shelv-white);
+
+    border: 1px solid var(--shelv-border);
+    border-radius: 20px;
+
+    box-shadow: var(--shelv-shadow);
+}
+
+.shelv-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 24px;
+}
+
+.shelv-panel-header span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: var(--shelv-text-muted);
+
+    font-size: 10px;
+    font-weight: 750;
+
+    letter-spacing: 0.08em;
+}
+
+.shelv-panel-header h3 {
+    margin: 0;
+
+    color: var(--shelv-text);
+
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.shelv-panel-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background: var(--shelv-green-pale);
+    color: var(--shelv-green);
+
+    font-size: 18px;
+}
+
+.shelv-panel-item {
+    min-height: 70px;
+    padding: 13px 0;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    border-top: 1px solid var(--shelv-border);
+}
+
+.shelv-panel-item-icon {
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    font-size: 17px;
+}
+
+.shelv-green-icon {
+    background: var(--shelv-green-pale);
+    color: var(--shelv-green);
+}
+
+.shelv-yellow-icon {
+    background: var(--shelv-yellow-pale);
+    color: var(--shelv-yellow);
+}
+
+.shelv-blue-icon {
+    background: var(--shelv-blue-pale);
+    color: var(--shelv-blue);
+}
+
+.shelv-panel-item strong,
+.shelv-panel-item span {
+    display: block;
+}
+
+.shelv-panel-item strong {
+    margin-bottom: 3px;
+
+    color: var(--shelv-text);
+
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.shelv-panel-item span {
+    color: var(--shelv-text-muted);
+
+    font-size: 12px;
+}
+
+
+/* -----------------------------------------------------
+   SOBRE SHELV
+----------------------------------------------------- */
+
+.shelv-about {
+    background: var(--shelv-white);
+
+    border-top: 1px solid var(--shelv-border);
+    border-bottom: 1px solid var(--shelv-border);
+}
+
+.shelv-section-heading {
+    width: min(780px, calc(100% - 56px));
+    margin: 0 auto;
+
+    padding: 82px 0;
+
+    text-align: center;
+}
+
+.shelv-section-heading > span,
+.shelv-technology-content > span,
+.shelv-cta > span {
+    display: block;
+
+    margin-bottom: 14px;
+
+    color: var(--shelv-green);
+
+    font-size: 11px;
+    font-weight: 750;
+
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.shelv-section-heading h2 {
+    margin: 0 auto 22px;
+
+    color: var(--shelv-text);
+
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 650;
+
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+
+.shelv-section-heading h2 strong {
+    color: var(--shelv-green);
+    font-weight: 700;
+}
+
+.shelv-section-heading p {
+    margin: 0 auto 15px;
+
+    color: var(--shelv-text-light);
+
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.shelv-section-heading p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* -----------------------------------------------------
+   FUNCIONES
+----------------------------------------------------- */
+
+.shelv-features {
+    width: min(1120px, calc(100% - 56px));
+    margin: 0 auto;
+
+    padding: 82px 0;
+}
+
+.shelv-section-heading-center {
+    width: 100%;
+    padding: 0;
+
+    margin-bottom: 42px;
+
+    text-align: center;
+}
+
+.shelv-section-heading-center h2 {
+    margin-bottom: 0;
+}
+
+.shelv-feature-grid {
+    width: min(1120px, calc(100% - 56px));
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 18px;
+}
+
+.shelv-feature-card {
+    min-height: 210px;
+    padding: 25px;
+
+    background: var(--shelv-white);
+
+    border: 1px solid var(--shelv-border);
+    border-radius: var(--shelv-radius);
+
+    box-shadow: var(--shelv-shadow);
+
+    transition:
+        transform var(--shelv-transition),
+        box-shadow var(--shelv-transition);
+}
+
+/* Primeras tres */
+
+.shelv-feature-card:nth-child(1),
+.shelv-feature-card:nth-child(2),
+.shelv-feature-card:nth-child(3) {
+    grid-column: span 2;
+}
+
+/* Últimas dos centradas */
+
+.shelv-feature-card:nth-child(4) {
+    grid-column: 2 / span 2;
+}
+
+.shelv-feature-card:nth-child(5) {
+    grid-column: 4 / span 2;
+}
+
+.shelv-feature-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shelv-shadow-hover);
+}
+
+.shelv-feature-icon {
+    width: 43px;
+    height: 43px;
+
+    margin-bottom: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    font-size: 18px;
+}
+
+.shelv-feature-green {
+    background: var(--shelv-green-pale);
+    color: var(--shelv-green);
+}
+
+.shelv-feature-yellow {
+    background: var(--shelv-yellow-pale);
+    color: var(--shelv-yellow);
+}
+
+.shelv-feature-orange {
+    background: var(--shelv-orange-pale);
+    color: var(--shelv-orange);
+}
+
+.shelv-feature-purple {
+    background: var(--shelv-purple-pale);
+    color: var(--shelv-purple);
+}
+
+.shelv-feature-blue {
+    background: var(--shelv-blue-pale);
+    color: var(--shelv-blue);
+}
+
+.shelv-feature-card h3 {
+    margin: 0 0 9px;
+
+    color: var(--shelv-text);
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.shelv-feature-card p {
+    margin: 0;
+
+    color: var(--shelv-text-light);
+
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+
+/* -----------------------------------------------------
+   TECNOLOGÍA
+----------------------------------------------------- */
+
+.shelv-technology {
+    background: var(--shelv-green-pale);
+
+    border-top: 1px solid var(--shelv-green-light);
+    border-bottom: 1px solid var(--shelv-green-light);
+}
+
+.shelv-technology-content {
+    width: min(780px, calc(100% - 56px));
+    margin: 0 auto;
+
+    padding: 82px 0;
+
+    text-align: center;
+}
+
+.shelv-technology-content h2 {
+    margin: 0 auto 20px;
+
+    color: var(--shelv-text);
+
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 650;
+
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+
+.shelv-technology-content h2 strong {
+    display: block;
+
+    color: var(--shelv-green);
+    font-weight: 700;
+}
+
+.shelv-technology-content p {
+    max-width: 720px;
+    margin: 0 auto 15px;
+
+    color: var(--shelv-text-light);
+
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.shelv-tech-points {
+    margin: 30px auto 0;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.shelv-tech-points div {
+    padding: 10px 14px;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    background: var(--shelv-white);
+
+    border: 1px solid var(--shelv-green-light);
+    border-radius: 9px;
+
+    color: var(--shelv-green-dark);
+
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.shelv-tech-points i {
+    font-size: 14px;
+}
+
+
+/* -----------------------------------------------------
+   CTA FINAL
+----------------------------------------------------- */
+
+.shelv-cta {
+    width: min(780px, calc(100% - 56px));
+    margin: 0 auto;
+
+    padding: 90px 0;
+
+    text-align: center;
+}
+
+.shelv-cta h2 {
+    margin: 0 auto 17px;
+
+    color: var(--shelv-text);
+
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 650;
+
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+
+.shelv-cta h2 strong {
+    display: block;
+
+    color: var(--shelv-green);
+    font-weight: 700;
+}
+
+.shelv-cta p {
+    margin: 0 auto 26px;
+
+    color: var(--shelv-text-light);
+
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.shelv-primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 11px 18px;
+
+    background: var(--shelv-green);
+
+    border: 1px solid var(--shelv-green);
+    border-radius: 10px;
+
+    color: white;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 650;
+
+    transition:
+        background-color var(--shelv-transition),
+        border-color var(--shelv-transition),
+        transform var(--shelv-transition),
+        box-shadow var(--shelv-transition);
+}
+
+.shelv-primary-button:hover {
+    background: var(--shelv-green-dark);
+    border-color: var(--shelv-green-dark);
+
+    color: white;
+
+    transform: translateY(-1px);
+
+    box-shadow: 0 5px 14px rgba(49, 92, 76, 0.16);
+}
+
+
+/* -----------------------------------------------------
+   RESPONSIVE
+----------------------------------------------------- */
+
+@media (max-width: 850px) {
+
+    .shelv-hero {
+        grid-template-columns: 1fr;
+        gap: 45px;
+
+        padding: 65px 0;
+    }
+
+    .shelv-hero-content {
+        max-width: 650px;
+        text-align: center;
+    }
+
+    .shelv-hero-panel {
+        margin: 0 auto;
+    }
+
+    .shelv-feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shelv-feature-card:nth-child(1),
+    .shelv-feature-card:nth-child(2),
+    .shelv-feature-card:nth-child(3),
+    .shelv-feature-card:nth-child(4),
+    .shelv-feature-card:nth-child(5) {
+        grid-column: auto;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .shelv-navbar-inner {
+        min-height: 65px;
+        padding: 0 18px;
+    }
+
+    .shelv-brand {
+        font-size: 19px;
+    }
+
+    .shelv-brand-mark {
+        width: 31px;
+        height: 31px;
+    }
+
+    .shelv-login-link {
+        padding: 8px 6px;
+        font-size: 13px;
+    }
+
+    .shelv-register-button {
+        padding: 8px 11px;
+        font-size: 13px;
+    }
+
+    .shelv-hero {
+        width: calc(100% - 40px);
+
+        min-height: auto;
+        padding: 55px 0 65px;
+
+        gap: 35px;
+    }
+
+    .shelv-hero-description {
+        font-size: 19px;
+    }
+
+    .shelv-hero-detail {
+        font-size: 14px;
+    }
+
+    .shelv-hero-panel {
+        padding: 21px;
+    }
+
+    .shelv-section-heading,
+    .shelv-features,
+    .shelv-technology-content,
+    .shelv-cta {
+        width: calc(100% - 40px);
+    }
+
+    .shelv-section-heading,
+    .shelv-features,
+    .shelv-technology-content {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .shelv-feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shelv-feature-card:nth-child(1),
+    .shelv-feature-card:nth-child(2),
+    .shelv-feature-card:nth-child(3),
+    .shelv-feature-card:nth-child(4),
+    .shelv-feature-card:nth-child(5) {
+        grid-column: auto;
+    }
+
+    .shelv-feature-card {
+        min-height: auto;
+    }
+
+    .shelv-tech-points {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .shelv-public-footer {
+        padding: 22px 20px;
+    }
+
+}
+/* =====================================================
+   SHELV — AJUSTES FINALES DE DISEÑO
+===================================================== */
+
+/* FONDOS CON MÁS COLOR */
+
+.shelv-public {
+    background:
+        radial-gradient(
+            circle at 8% 18%,
+            rgba(220, 235, 227, 0.55),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 92% 48%,
+            rgba(237, 243, 248, 0.7),
+            transparent 28%
+        ),
+        var(--shelv-background);
+}
+
+/* HERO */
+
+.shelv-hero {
+    position: relative;
+}
+
+.shelv-hero-content {
+    text-align: center;
+}
+
+.shelv-hero-label {
+    color: var(--shelv-blue);
+}
+
+.shelv-hero h1 {
+    color: var(--shelv-green-dark);
+}
+
+.shelv-hero-description {
+    color: var(--shelv-text);
+}
+
+/* TÍTULOS DE SECCIÓN */
+
+.shelv-section-heading > span {
+    color: var(--shelv-purple);
+}
+
+.shelv-section-heading h2 {
+    text-align: center;
+}
+
+.shelv-section-heading h2 strong {
+    color: var(--shelv-green);
+}
+
+.shelv-section-heading p {
+    text-align: center;
+}
+
+/* FUNCIONES */
+
+.shelv-section-heading-center > span {
+    color: var(--shelv-blue);
+}
+
+.shelv-feature-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.shelv-feature-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background: #dcebe3;
+}
+
+.shelv-feature-card:nth-child(2)::before {
+    background: #fff0b8;
+}
+
+.shelv-feature-card:nth-child(3)::before {
+    background: #f8d8bd;
+}
+
+.shelv-feature-card:nth-child(4)::before {
+    background: #ded4ed;
+}
+
+.shelv-feature-card:nth-child(5)::before {
+    background: #d6e3ef;
+}
+
+/* TECNOLOGÍA */
+
+.shelv-technology {
+    background: var(--shelv-white) !important;
+}
+
+.shelv-technology-content {
+    text-align: center;
+}
+
+.shelv-technology-content > span {
+    color: var(--shelv-blue);
+}
+
+.shelv-technology-content h2 {
+    text-align: center;
+}
+
+.shelv-technology-content h2 strong {
+    color: var(--shelv-green);
+}
+
+.shelv-tech-points {
+    align-items: center;
+}
+
+.shelv-tech-points div {
+    min-width: 145px;
+    justify-content: center;
+    text-align: center;
+}
+
+.shelv-tech-points div i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* CTA */
+
+.shelv-cta {
+    text-align: center;
+}
+
+.shelv-cta > span {
+    color: var(--shelv-purple);
+}
+
+.shelv-cta h2 {
+    text-align: center;
+}
+
+.shelv-cta h2 strong {
+    color: var(--shelv-green);
+}
+
+.shelv-cta p {
+    text-align: center;
+}
+
+/* FOOTER */
+
+.shelv-public-footer {
+    width: 100%;
+    min-height: 95px;
+    padding: 24px 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--shelv-white);
+    border-top: 1px solid var(--shelv-border);
+
+    text-align: center;
+}
+
+.shelv-public-footer p {
+    width: 100%;
+    margin: 0;
+
+    color: var(--shelv-text-muted);
+
+    font-size: 12px;
+    line-height: 1.5;
+
+    text-align: center;
+}
+
+.shelv-trademark {
+    margin-left: 2px;
+    color: var(--shelv-text-muted);
+    font-size: 10px;
+    vertical-align: super;
+}
+
+/* =====================================================
+   SHELV — AJUSTES FINALES LANDING
+===================================================== */
+
+/* -----------------------------------------------------
+   FONDOS — UNIFORMES
+----------------------------------------------------- */
+
+.shelv-public {
+    background-color: var(--shelv-white);
+}
+
+.shelv-hero {
+    background-color: var(--shelv-green-light) !important;
+}
+
+.shelv-about {
+    background-color: var(--shelv-white) !important;
+}
+
+.shelv-features {
+    background-color: var(--shelv-green-light) !important;
+}
+
+.shelv-technology,
+.shelv-technology-content {
+    background: var(--shelv-white) !important;
+}
+
+.shelv-cta {
+    background-color: var(--shelv-white) !important;
+}
+
+.shelv-hero,
+.shelv-about,
+.shelv-features,
+.shelv-technology,
+.shelv-cta {
+    width: 100%;
+}
+
+/* -----------------------------------------------------
+   SUBTÍTULOS
+----------------------------------------------------- */
+
+.shelv-hero-label,
+.shelv-section-heading > span,
+.shelv-technology-content > span,
+.shelv-cta > span {
+    color: var(--shelv-green) !important;
+}
+
+
+/* -----------------------------------------------------
+   HERO — TEXTOS
+----------------------------------------------------- */
+
+.shelv-hero-content {
+    text-align: center;
+}
+
+.shelv-hero-description {
+    max-width: 500px;
+
+    margin: 0 auto 16px;
+
+    color: var(--shelv-text);
+
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.55;
+
+    text-align: center;
+}
+
+.shelv-hero-detail {
+    max-width: 500px;
+
+    margin: 0 auto;
+
+    color: var(--shelv-text-light);
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+
+    text-align: center;
+}
+
+
+/* -----------------------------------------------------
+   TÍTULOS
+----------------------------------------------------- */
+
+.shelv-section-heading h2,
+.shelv-technology-content h2,
+.shelv-cta h2 {
+    text-align: center;
+}
+
+.shelv-section-heading h2 strong,
+.shelv-technology-content h2 strong,
+.shelv-cta h2 strong {
+    color: var(--shelv-green);
+}
+
+.shelv-about .shelv-section-heading h2 strong {
+    display: block;
+}
+
+
+/* -----------------------------------------------------
+   TARJETAS DE FUNCIONES
+----------------------------------------------------- */
+
+.shelv-feature-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.shelv-feature-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background-color: var(--shelv-green-light);
+}
+
+.shelv-feature-card:nth-child(2)::before {
+    background-color: var(--shelv-yellow-pale);
+}
+
+.shelv-feature-card:nth-child(3)::before {
+    background-color: var(--shelv-orange-pale);
+}
+
+.shelv-feature-card:nth-child(4)::before {
+    background-color: var(--shelv-purple-pale);
+}
+
+.shelv-feature-card:nth-child(5)::before {
+    background-color: var(--shelv-blue-pale);
+}
+
+
+/* -----------------------------------------------------
+   TECNOLOGÍA
+----------------------------------------------------- */
+
+.shelv-tech-points {
+    width: 100%;
+
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+
+    gap: 12px;
+}
+
+.shelv-tech-points div {
+    min-width: 155px;
+    min-height: 48px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    text-align: center;
+}
+
+
+/* -----------------------------------------------------
+   EMOJIS
+----------------------------------------------------- */
+
+.shelv-emoji {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family:
+        "Segoe UI Emoji",
+        "Noto Color Emoji",
+        sans-serif;
+
+    line-height: 1;
+}
+
+
+/* -----------------------------------------------------
+   FOOTER
+----------------------------------------------------- */
+
+.shelv-public-footer {
+    width: 100%;
+    min-height: 80px;
+
+    margin: 0;
+    padding: 24px 20px;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--shelv-white);
+
+    border-top: 1px solid var(--shelv-border);
+
+    text-align: center;
+}
+
+.shelv-public-footer p {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    color: var(--shelv-text-muted);
+
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+
+    text-align: center;
+}
+
+.shelv-trademark {
+    display: inline-block;
+
+    margin-left: 2px;
+
+    color: var(--shelv-text-muted);
+
+    font-size: 9px;
+    line-height: 1;
+
+    vertical-align: super;
+}
+
+/* =====================================================
+   AUTENTICACIÓN — INICIAR SESIÓN / CREAR CUENTA
+===================================================== */
+
+.auth-container {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+
+    padding: 32px;
+
+    background-color: var(--shelv-white);
+
+    border: 1px solid var(--shelv-border);
+    border-radius: var(--shelv-radius);
+
+    box-shadow: var(--shelv-shadow);
+}
+
+.auth-card h2 {
+    margin-bottom: 8px;
+
+    color: var(--shelv-green-dark);
+
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.auth-card > p {
+    color: var(--shelv-text-light);
+}
+
+.auth-card .form-label {
+    margin-bottom: 6px;
+
+    color: var(--shelv-text);
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.auth-card .form-control {
+    min-height: 44px;
+
+    padding: 9px 12px;
+
+    font-size: 14px;
+}
+
+.auth-card .mb-3 {
+    margin-bottom: 16px !important;
+}
+
+.auth-card .btn {
+    min-height: 44px;
+}
+
+.auth-card .mt-3 {
+    margin-top: 18px !important;
+
+    margin-bottom: 0;
+}
+/* =====================================================
+   SHELV — EQUIPO DE DESARROLLO
+===================================================== */
+
+.shelv-team {
+    width: 100%;
+    padding: 90px 40px;
+    background-color: var(--shelv-green-light);
+}
+
+.shelv-team .shelv-section-heading {
+    max-width: 720px;
+    margin: 0 auto 50px;
+}
+
+.shelv-team .shelv-section-heading > span {
+    color: var(--shelv-green) !important;
+}
+
+.shelv-team .shelv-section-heading h2 {
+    text-align: center;
+}
+
+.shelv-team .shelv-section-heading h2 strong {
+    color: var(--shelv-green);
+}
+
+.shelv-team .shelv-section-heading p {
+    max-width: 600px;
+    margin: 18px auto 0;
+    color: var(--shelv-text-light);
+    text-align: center;
+    line-height: 1.7;
+}
+
+
+/* -----------------------------------------------------
+   TARJETAS
+----------------------------------------------------- */
+
+.shelv-team-grid {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.shelv-team-card {
+    padding: 22px 16px;
+    background-color: var(--shelv-surface-soft);
+    border: 1px solid var(--shelv-border);
+    border-radius: var(--shelv-radius);
+    text-align: center;
+    transition:
+        transform var(--shelv-transition),
+        box-shadow var(--shelv-transition);
+}
+
+.shelv-team-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shelv-shadow-hover);
+}
+
+
+/* -----------------------------------------------------
+   ESPACIO PARA FOTOS
+----------------------------------------------------- */
+
+.shelv-team-photo {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 50%;
+    background-color: var(--shelv-green-light);
+    border: 4px solid var(--shelv-white);
+    box-shadow: var(--shelv-shadow);
+}
+
+.shelv-team-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.shelv-team-photo span {
+
+    color: var(--shelv-green);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+
+/* -----------------------------------------------------
+   NOMBRES
+----------------------------------------------------- */
+
+.shelv-team-card h3 {
+    margin: 0;
+    color: var(--shelv-text);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+
+/* -----------------------------------------------------
+   RESPONSIVE
+----------------------------------------------------- */
+
+@media (max-width: 1000px) {
+
+    .shelv-team-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .shelv-team {
+        padding: 70px 25px;
+    }
+
+    .shelv-team-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .shelv-team-photo {
+        width: 125px;
+        height: 125px;
+    }
+
+}
+
+@media (max-width: 430px) {
+
+    .shelv-team-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =========================================================
+   CONFIGURACIÓN
+========================================================= */
+
+/* Layout general */
+.configuracion-layout {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* =========================================================
+   MENÚ INTERNO
+========================================================= */
+
+.configuracion-menu {
+    background: var(--shelv-white);
+    border: 1px solid #e4e9e6;
+    border-radius: 14px;
+    padding: 10px;
+    box-shadow: var(--shelv-shadow);
+}
+
+.config-menu-item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 13px 14px;
+    margin-bottom: 4px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: transparent;
+    color: var(--shelv-text-light);
+
+    font-size: 14px;
+    font-weight: 500;
+
+    text-align: left;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.config-menu-item:last-child {
+    margin-bottom: 0;
+}
+
+.config-menu-item:hover {
+    background-color: var(--shelv-green-pale);
+    color: var(--shelv-green-dark);
+}
+ 
+.config-menu-item.active { 
+    background: var(--shelv-green-pale); 
+    color: var(--shelv-green-dark); 
+    font-weight: 600; 
+}
+
+.config-menu-item span:first-child {
+    width: 22px;
+    text-align: center;
+    font-size: 17px;
+}
+
+/* =========================================================
+   CONTENIDO
+========================================================= */
+
+.configuracion-contenido {
+    min-width: 0;
+}
+
+.config-seccion {
+    display: none;
+
+    background: var(--shelv-white);
+    border: 1px solid #e4e9e6;
+    border-radius: 14px;
+
+    padding: 30px;
+
+    box-shadow: var(--shelv-shadow);
+}
+
+.config-seccion.activa {
+    display: block;
+}
+
+/* Títulos de cada sección */
+
+.config-titulo {
+    margin-bottom: 28px;
+}
+
+.config-titulo h2 {
+    margin: 0 0 6px;
+
+    color: var(--shelv-green-dark);
+
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.config-titulo p {
+    margin: 0;
+
+    color: var(--shelv-text-light);
+    font-size: 14px;
+}
+
+/* =========================================================
+   CAMPOS
+========================================================= */
+
+.config-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.config-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.config-campo label {
+    color: #44534c;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.config-campo input {
+    width: 100%;
+
+    padding: 11px 13px;
+
+    border: 1px solid #d9e1dc;
+    border-radius: 8px;
+
+    background: #fafcfb;
+    color: #34423b;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.2s ease;
+}
+
+.config-campo input:focus {
+    border-color: var(--shelv-green);
+    box-shadow: 0 0 0 3px rgba(79, 128, 107, 0.10);
+    background: #ffffff;
+}
+
+/* =========================================================
+   OPCIONES
+========================================================= */
+
+.config-opcion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid #e9eeeb;
+}
+
+.config-opcion:last-child {
+    border-bottom: none;
+}
+
+.config-opcion h3 {
+    margin: 0 0 5px;
+
+    color: #3f4d46;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.config-opcion p {
+    margin: 0;
+
+    color: var(--shelv-text-light);
+
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* =========================================================
+   BOTONES
+========================================================= */
+
+.config-button-secondary {
+    flex-shrink: 0;
+
+    padding: 9px 15px;
+
+    border: 1px solid #cfdad4;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: var(--shelv-green-dark);
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.config-button-secondary:hover {
+    background: #eef4f0;
+    border-color: var(--shelv-green);
+}
+
+/* =========================================================
+   APARIENCIA - PALETAS
+========================================================= */
+
+.config-bloque {
+    padding: 20px 0;
+
+    border-bottom: 1px solid #e9eeeb;
+}
+
+.config-bloque:first-of-type {
+    padding-top: 0;
+}
+
+.config-bloque:last-child {
+    border-bottom: none;
+}
+
+.config-bloque h3 {
+    margin: 0 0 5px;
+
+    color: #3f4d46;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.config-bloque > p {
+    margin: 0 0 16px;
+
+    color: var(--shelv-text-light);
+
+    font-size: 13px;
+}
+
+.config-paletas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.config-paleta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 13px;
+
+    border: 1px solid var(--shelv-border);
+    border-radius: 10px;
+
+    background-color: var(--shelv-white);
+    color: var(--shelv-text-light);
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background-color var(--shelv-transition),
+        border-color var(--shelv-transition),
+        color var(--shelv-transition),
+        transform var(--shelv-transition);
+}
+
+.config-paleta:hover {
+    background-color: var(--shelv-green-pale);
+    border-color: var(--shelv-green);
+    color: var(--shelv-green-dark);
+    transform: translateY(-1px);
+}
+
+.config-paleta.activa {
+    background-color: var(--shelv-green-pale);
+    border-color: var(--shelv-green);
+    color: var(--shelv-green-dark);
+}
+.paleta-color {
+    width: 18px;
+    height: 18px;
+
+    border-radius: 50%;
+
+    display: inline-block;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.paleta-color.verde {
+    background: #4f806b;
+}
+
+.paleta-color.lavanda {
+    background: #8068a6;
+}
+
+.paleta-color.celeste {
+    background: #5b82a8;
+}
+
+.paleta-color.durazno {
+    background: #c27d58;
+}
+
+.paleta-color.amarillo {
+    background: #b9953f;
+}
+
+.paleta-color.rosa {
+    background: #b87889;
+}
+/* =========================================================
+   TEMA
+========================================================= */
+
+.config-temas {
+    display: flex;
+    gap: 10px;
+}
+
+.config-tema {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 9px 15px;
+
+    border: 1px solid var(--shelv-border);
+    border-radius: 10px;
+
+    background-color: var(--shelv-white);
+    color: var(--shelv-text-light);
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background-color var(--shelv-transition),
+        border-color var(--shelv-transition),
+        color var(--shelv-transition),
+        transform var(--shelv-transition);
+}
+
+.config-tema:hover {
+    background-color: var(--shelv-green-pale);
+    border-color: var(--shelv-green);
+    color: var(--shelv-green-dark);
+    transform: translateY(-1px);
+}
+
+.config-tema.activo {
+    background-color: var(--shelv-green-pale);
+    border-color: var(--shelv-green);
+    color: var(--shelv-green-dark);
+}
+
+/* =========================================================
+   SWITCHES
+========================================================= */
+
+.config-switch {
+    position: relative;
+
+    width: 42px;
+    height: 23px;
+
+    flex-shrink: 0;
+}
+
+.config-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.config-switch span {
+    position: absolute;
+    inset: 0;
+
+    background: #d8e0db;
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.config-switch span::before {
+    content: "";
+
+    position: absolute;
+
+    width: 17px;
+    height: 17px;
+
+    left: 3px;
+    top: 3px;
+
+    background: #ffffff;
+    border-radius: 50%;
+
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+
+    transition: 0.2s ease;
+}
+
+.config-switch input:checked + span {
+    background: var(--shelv-green);
+}
+
+.config-switch input:checked + span::before {
+    transform: translateX(19px);
+}
+
+/* =========================================================
+   SENSORES
+========================================================= */
+
+.config-sensor {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 18px;
+
+    border: 1px solid #e1e8e3;
+    border-radius: 10px;
+
+    background: #fafcfb;
+}
+
+.config-sensor-icon {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #e8f0eb;
+
+    font-size: 21px;
+}
+
+.config-sensor-info {
+    flex: 1;
+}
+
+.config-sensor-info h3 {
+    margin: 0 0 5px;
+
+    color: #3f4d46;
+
+    font-size: 15px;
+}
+
+.config-sensor-info p {
+    margin: 0 0 5px;
+
+    color: var(--shelv-text-light);
+
+    font-size: 13px;
+}
+
+.config-sensor-info strong {
+    color: var(--shelv-text-light);
+}
+
+.sensor-estado {
+    color: var(--shelv-green-dark);
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =========================================================
+   AYUDA
+========================================================= */
+
+.config-ayuda details {
+    border-bottom: 1px solid #e5ebe7;
+}
+
+.config-ayuda details:first-child {
+    border-top: 1px solid #e5ebe7;
+}
+
+.config-ayuda summary {
+    padding: 17px 4px;
+
+    color: #46554d;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    list-style: none;
+}
+
+.config-ayuda summary::-webkit-details-marker {
+    display: none;
+}
+
+
+.config-ayuda details[open] summary::after {
+    content: "−";
+}
+
+.ayuda-contenido {
+    padding: 0 4px 18px;
+
+    color: var(--shelv-text-light);
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.ayuda-contenido p {
+    margin: 5px 0;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 800px) {
+
+    .configuracion-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .configuracion-menu {
+    background: var(--shelv-white);
+    border: 1px solid var(--shelv-border);
+}
+
+    .config-menu-item {
+    background: transparent;
+    color: var(--shelv-text-light);
+}
+
+    .configuracion-contenido {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .config-seccion {
+        padding: 22px;
+    }
+
+    .config-opcion {
+        align-items: flex-start;
+    }
+
+    .config-sensor {
+        flex-wrap: wrap;
+    }
+
+    .config-sensor .config-button-secondary {
+        width: 100%;
+    }
+
+}
+
+/* Ajuste de encabezado de Notas */
+.notas-page .pantry-topbar {
+    margin-top: 0;
+}
+
+/* =========================================================
+   PRODUCTOS — TARJETAS UNIFORMES
+========================================================= */
+
+#listaProductos .producto-item {
+    display: flex;
+}
+
+#listaProductos .producto-card {
+    width: 100%;
+    height: 360px !important;
+    min-height: 360px !important;
+    max-height: 360px !important;
+
+    display: flex;
+    flex-direction: column;
+
+    box-sizing: border-box;
+}
+
+#listaProductos .producto-acciones {
+    margin-top: auto !important;
+    flex-shrink: 0;
+}
+/* =========================================================
+   PRODUCTOS — ESTADOS EN COLUMNA
+========================================================= */
+
+#listaProductos .producto-encabezado {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+#listaProductos .producto-identificacion {
+    flex: 1;
+    min-width: 0;
+}
+
+#listaProductos .producto-estados {
+    width: 135px;
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+}
+
+#listaProductos .producto-estados .badge {
+    display: block;
+    width: 100%;
+    text-align: center;
+    white-space: normal;
+}
+
+/* =====================================================
+   SENSORES — TARJETAS
+===================================================== */
+
+.sensor-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 360px;
+}
+
+.sensor-card-header {
+    margin-bottom: 24px;
+}
+
+.sensor-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    margin-bottom: 14px;
+
+    border-radius: 12px;
+
+    background-color: var(--shelv-green-pale);
+    color: var(--shelv-green-dark);
+
+    font-size: 20px;
+}
+
+.sensor-name {
+    margin: 0 0 5px;
+
+    color: var(--shelv-text);
+
+    font-size: 20px;
+    font-weight: 750;
+}
+
+.sensor-id {
+    color: var(--shelv-text-light);
+
+    font-size: 12px;
+    font-weight: 600;
+
+    letter-spacing: 0.04em;
+}
+
+.sensor-info {
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+
+    padding: 13px 0;
+
+    border-top: 1px solid var(--shelv-border);
+}
+
+.sensor-label {
+    color: var(--shelv-text-light);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.sensor-value {
+    color: var(--shelv-text);
+
+    font-size: 14px;
+}
+
+.sensor-measurement {
+    color: var(--shelv-green-dark);
+
+    font-size: 24px;
+    font-weight: 750;
+}
+
+.sensor-actions {
+    margin-top: auto;
+    padding-top: 18px;
+}
+
+.sensor-config-btn {
+    width: 100%;
+    text-align: center;
+}
+
+/* =====================================================
+   SENSORES — ACCIONES
+===================================================== */
+
+.sensor-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    margin-top: auto;
+    padding-top: 18px;
+}
+
+.sensor-actions form {
+    margin: 0;
+}
+
+.sensor-config-btn,
+.sensor-delete-btn {
+    width: 100%;
+    text-align: center;
+}
+
+.sensor-delete-btn {
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =========================================================
+   TEMA OSCURO — CONFIGURACIÓN
+========================================================= */
+
+body.tema-oscuro .configuracion-menu,
+body.tema-oscuro .config-seccion {
+    background-color: var(--shelv-white);
+    border-color: var(--shelv-border);
+}
+
+body.tema-oscuro .config-menu-item {
+    background-color: transparent;
+    color: var(--shelv-text-light);
+}
+
+body.tema-oscuro .config-menu-item:hover {
+    background-color: var(--shelv-green-pale);
+    color: var(--shelv-green);
+}
+
+body.tema-oscuro .config-menu-item.active {
+    background-color: var(--shelv-green-pale);
+    color: var(--shelv-green);
+}
+
+body.tema-oscuro .config-menu-item.active:hover {
+    background-color: var(--shelv-green-pale);
+    color: var(--shelv-green);
+}
+
+body.tema-oscuro .config-titulo h2 {
+    color: var(--shelv-green-light);
+}
+
+body.tema-oscuro .config-titulo p,
+body.tema-oscuro .config-opcion p,
+body.tema-oscuro .config-bloque > p {
+    color: var(--shelv-text-light);
+}
+
+body.tema-oscuro .config-opcion h3,
+body.tema-oscuro .config-bloque h3 {
+    color: #ffffff;
+}
+
+body.tema-oscuro .config-campo label {
+    color: var(--shelv-text-light);
+}
+
+body.tema-oscuro .config-campo input,
+body.tema-oscuro .config-campo select,
+body.tema-oscuro .config-campo textarea {
+    background-color: #1d211f;
+    border-color: var(--shelv-border);
+    color: #ffffff;
+}
+
+body.tema-oscuro .config-campo input:focus,
+body.tema-oscuro .config-campo select:focus,
+body.tema-oscuro .config-campo textarea:focus {
+    background-color: #202522;
+    border-color: var(--shelv-green);
+    color: #ffffff;
+}
+
+body.tema-oscuro .config-button-secondary {
+    background-color: var(--shelv-green-pale);
+    border-color: var(--shelv-green);
+    color: var(--shelv-green-dark);
+}
+
+body.tema-oscuro .config-button-secondary:hover {
+    background-color: var(--shelv-green-light);
+    color: var(--shelv-green-dark);
+}
+/* =========================================================
+   TEMA OSCURO — MODALES
+========================================================= */
+
+body.tema-oscuro .modal-content {
+    background-color: var(--shelv-white);
+    border: 1px solid var(--shelv-border);
+    color: var(--shelv-text);
+}
+
+body.tema-oscuro .modal-header,
+body.tema-oscuro .modal-footer {
+    border-color: var(--shelv-border);
+}
+
+body.tema-oscuro .modal-title {
+    color: #ffffff;
+}
+
+body.tema-oscuro .modal-body {
+    color: var(--shelv-text-light);
+}
+
+body.tema-oscuro .modal-body label {
+    color: var(--shelv-text-light);
+}
+
+body.tema-oscuro .modal-body .form-control,
+body.tema-oscuro .modal-body .form-select {
+    background-color: #1d211f;
+    border-color: var(--shelv-border);
+    color: #ffffff;
+}
+
+body.tema-oscuro .modal-body .form-control::placeholder {
+    color: #aeb7b2;
+}
+
+body.tema-oscuro .modal-body .form-control:focus,
+body.tema-oscuro .modal-body .form-select:focus {
+    background-color: #202522;
+    border-color: var(--shelv-green);
+    color: #ffffff;
+}
+
+body.tema-oscuro .modal-footer .btn-secondary {
+    background-color: #343a37;
+    border-color: #454c48;
+    color: #ffffff;
+}
+/* =========================================================
+   TEMA OSCURO — NOTAS
+========================================================= */
+
+body.tema-oscuro .note-list-item {
+    background-color: #242826;
+    border-color: var(--shelv-border);
+}
+
+body.tema-oscuro .note-list-icon {
+    background-color: var(--shelv-green-pale);
+    color: var(--shelv-green-light);
+}
+
+body.tema-oscuro .note-list-title {
+    color: #ffffff;
+}
+
+body.tema-oscuro .note-list-text {
+    color: var(--shelv-text-light);
+}
+
+body.tema-oscuro .note-list-date {
+    color: var(--shelv-text-muted);
+}
+
+body.tema-oscuro .note-delete-button {
+    background-color: #38272b;
+    color: #f0a9b7;
+}
+
+body.tema-oscuro .note-delete-button:hover {
+    background-color: #4a3037;
+}
+
+/* =========================================================
+   TEMA OSCURO — TEXTOS SECUNDARIOS
+========================================================= */
+
+body.tema-oscuro .text-secondary {
+    color: var(--shelv-text-light) !important;
+}
+
+/* =========================================================
+   TEMA OSCURO — BOTONES DE APARIENCIA
+========================================================= */
+
+body.tema-oscuro .config-paleta,
+body.tema-oscuro .config-tema {
+    background-color: var(--shelv-white);
+    border-color: var(--shelv-border);
+    color: var(--shelv-text-light);
+}
+
+body.tema-oscuro .config-paleta:hover,
+body.tema-oscuro .config-tema:hover {
+    background-color: var(--shelv-surface-soft);
+    border-color: var(--shelv-green);
+    color: var(--shelv-green-light);
+    transform: translateY(-1px);
+}
+
+body.tema-oscuro .config-paleta.activa,
+body.tema-oscuro .config-tema.activo {
+    background-color: var(--shelv-green-dark);
+    border-color: var(--shelv-green);
+    color: #ffffff;
+}
+
+/* =========================================================
+   TEMA OSCURO — SENSORES
+========================================================= */
+
+body.tema-oscuro .config-sensor {
+    background-color: var(--shelv-surface-soft);
+    border-color: var(--shelv-border);
+}
+
+body.tema-oscuro .config-sensor-info h3 {
+    color: #ffffff;
+}
+
+body.tema-oscuro .config-sensor-info p {
+    color: var(--shelv-text-light);
+}
+
+body.tema-oscuro .config-sensor-info strong {
+    color: #ffffff;
+}
+
+body.tema-oscuro .sensor-estado {
+    color: var(--shelv-green);
+}
+
+
+/* =========================================================
+   TEMA OSCURO — AYUDA
+========================================================= */
+
+body.tema-oscuro .config-ayuda summary {
+    color: #d7ddda;
+}
+
+/* Configuración individual de sensores */
+
+.sensor-ultima-comunicacion {
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+.sensor-control-peso {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    border-top: none !important;
+    box-shadow: none !important;
+}
+
+/* Quitar separadores de las secciones del sensor */
+
+.config-seccion.activa .config-titulo {
+    border-top: none !important;
+    border-bottom: none !important;
+}
+
+.config-seccion.activa .config-opcion {
+    border-top: none !important;
+}
+
+.config-seccion.activa .config-opcion:last-child {
+    border-bottom: none !important;
+}
+
+/* Configurar sensor: separar las secciones sin líneas */
+
+.sensor-ultima-comunicacion {
+    border-bottom: none !important;
+}
+
+.sensor-control-peso {
+    border-top: none !important;
+}
+
+/* Configurar sensor: eliminar líneas entre secciones */
+
+.sensor-ultima-comunicacion {
+    border-bottom: none !important;
+}
+
+.sensor-ultima-opcion-producto {
+    border-bottom: none !important;
+}
+
+.sensor-control-peso {
+    border-top: none !important;
+}
+.config-ayuda summary::after {
+    content: "";
+
+    float: right;
+
+    width: 8px;
+    height: 8px;
+
+    border-right: 1.5px solid var(--shelv-green);
+    border-bottom: 1.5px solid var(--shelv-green);
+
+    transform: rotate(45deg);
+
+    margin-top: 2px;
+    margin-right: 4px;
+
+    transition: transform 0.2s ease;
+}
+
+.config-ayuda details[open] summary::after {
+    transform: rotate(225deg);
+    margin-top: 7px;
+}
+
+.config-ayuda-contenido {
+    padding: 0 4px 18px;
+    color: var(--shelv-text-light);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.config-ayuda-contenido p {
+    margin: 5px 0;
+}
+
+.config-ayuda summary {
+    font-size: 13px;
+}
